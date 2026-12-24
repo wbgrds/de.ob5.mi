@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mi.ob5.de/sitemap.xml
